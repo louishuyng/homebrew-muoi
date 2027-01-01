@@ -1,6 +1,6 @@
 cask "muoi" do
-  version "1.5.0"
-  sha256 "dfddef714d607680111a2748e21c6a021a82b922b49e36414d36a5bb9cc35085"
+  version "1.5.1"
+  sha256 "69951f44540016ccc5c757c97043bcce8c1b4755e20a0837340c2e3daaaa46ac"
 
   url "https://github.com/louishuyng/muoi/releases/download/v#{version}/Muoi-#{version}.dmg"
   name "Muỗi"
